@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-apache-kafka
-  version: "3.1.0"
+  version: "3.2.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_apache_kafka-${{ version }}.tar.gz
-  sha256: e739369a1482c0327dca60c20d122587ae883f145513043763c0fb59d8ef0c21
+  sha256: 5bfae32d2f749115f09cede1b55a5904a54ae2b90c7eb6dc22f0f28434434bad
 
 build:
   noarch: python
